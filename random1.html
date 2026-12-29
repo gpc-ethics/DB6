@@ -1,0 +1,26 @@
+<!-- random.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    const pages = [
+      'dilemma1.html',
+      'dilemma2.html',
+      'dilemma3.html',
+      'dilemma4.html',
+      'dilemma5.html',
+      'dilemma6.html',
+      'dilemma7.html',
+      'dilemma8.html',
+      'dilemma9.html'
+    ];
+    const randomPage = pages[Math.floor(Math.random() * pages.length)];
+    window.location.href = randomPage;
+  </script>
+</head>
+<body>
+  <p>Redirecting to a random page...</p>
+</body>
+</html>
